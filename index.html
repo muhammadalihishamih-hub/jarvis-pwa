@@ -325,7 +325,8 @@
     localStorage.setItem("jarvis_gemini_key", geminiApiKey);
     closeSettings();
     respond("JARVIS API key saved.");
-  }
+  } 
+if ("serviceWorker" in navigator) { navigator.serviceWorker.register("./sw.js"); }
 </script>
 </body>
 </html>
